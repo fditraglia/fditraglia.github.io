@@ -378,12 +378,12 @@ in_progress:
   - given: Frank
     family: Schorfheide
 - id: bayes-high-dim
-  title: Bayesian Causal Inference in High Dimensions
+  title: Bayesian Causal Inference and Orthogonality in High Dimensions
   coauthors:
   - given: Laura
     family: Liu
 - id: robustness
-  title: Evaluating Robustness at Scale
+  title: 'Robustness at Scale: How fragile are empirical economic results?'
   coauthors:
   - given: Johanna
     family: Einsiedler
