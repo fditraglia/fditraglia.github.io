@@ -371,6 +371,18 @@ working_papers:
   abstract: >-
     A fundamental assumption in the introductory textbook approach to randomized controlled trials is the absence of spillovers: that assigning a particular treatment to one participant has no causal effect on any other participant. In practice, however, spillovers between experimental participants are common in social science, arising through mechanisms such as displacement and contagion. This chapter presents a comprehensive practitioner’s guide to designing and analyzing randomized controlled trials in the presence of spillovers. We discuss four main approaches: (1) randomized saturation designs that decompose direct and spillover effects by varying treatment intensity across clusters; (2) cluster designs that exploit natural variation in program eligibility to estimate spillovers; (3) group formation experiments that study peer effects by randomly grouping participants; and (4) network targeting experiments that test strategies for leveraging spillovers to improve program effectiveness. For each approach, we detail the necessary assumptions and the meaning of the causal effects that can be recovered. We also provide practical implementation guidance and discuss a variety of real-world applications, ranging from labor market interventions to education and public health. The chapter concludes with a brief overview of extensions, including non-compliance, exposure mappings, and within-cluster network analysis.
   abstract_source: chapter manuscript, version of 2026-07-05
+- id: eclips-protocol
+  title: 'ECLIPS: An interagency protocol for home-based capillary blood sampling to assess lead exposure in children'
+  coauthors:
+  - given: Angela
+    family: Bayona-Valderrama
+  - given: Lindsay
+    family: Bramwell
+  - given: Ludovica
+    family: Gazze
+  et_al: true
+  venue_note: Minor Revision, BMJ Open
+  summary: Protocol for a feasibility study of home-based finger-prick blood lead testing for young children in Leeds, England
 in_progress:
 - id: inference-21c
   title: Inference for the 21st Century
